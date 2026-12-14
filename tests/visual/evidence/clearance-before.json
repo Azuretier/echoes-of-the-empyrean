@@ -1,0 +1,167 @@
+{
+  "method": "Spheres attached to the animated skeleton, constant gaits only",
+  "spheresPerLeg": 22,
+  "velocityUnit": "m/s",
+  "angles": [
+    -180,
+    177
+  ],
+  "incrementDegrees": 3,
+  "samplesPerCycle": 120,
+  "cases": 187200,
+  "affected": 10332,
+  "minima": [
+    {
+      "area": "shoe",
+      "flagged": 7390,
+      "at": {
+        "speed": 8.1,
+        "angle": -132,
+        "frame": 23,
+        "pair": "ankle-toe"
+      },
+      "clearanceMm": -79.3
+    },
+    {
+      "area": "lowerLeg",
+      "flagged": 9266,
+      "at": {
+        "speed": 8.1,
+        "angle": -132,
+        "frame": 21,
+        "pair": "ankle-toe"
+      },
+      "clearanceMm": -70
+    },
+    {
+      "area": "kneeAndUpperLeg",
+      "flagged": 5122,
+      "at": {
+        "speed": 3,
+        "angle": 144,
+        "frame": 94,
+        "pair": "knee-greave"
+      },
+      "clearanceMm": -35.8
+    }
+  ],
+  "data": [
+    {
+      "speed": 0.4,
+      "flagged": 638,
+      "clearanceMm": [
+        -59.3,
+        -35.4,
+        -26.1
+      ]
+    },
+    {
+      "speed": 1.2,
+      "flagged": 648,
+      "clearanceMm": [
+        -59.3,
+        -37.9,
+        -28.9
+      ]
+    },
+    {
+      "speed": 1.8,
+      "flagged": 658,
+      "clearanceMm": [
+        -59.3,
+        -40.1,
+        -30.4
+      ]
+    },
+    {
+      "speed": 2,
+      "flagged": 668,
+      "clearanceMm": [
+        -61.6,
+        -41,
+        -32.3
+      ]
+    },
+    {
+      "speed": 2.3,
+      "flagged": 694,
+      "clearanceMm": [
+        -64.7,
+        -42.9,
+        -34.3
+      ]
+    },
+    {
+      "speed": 2.6,
+      "flagged": 702,
+      "clearanceMm": [
+        -67.2,
+        -46.2,
+        -35.4
+      ]
+    },
+    {
+      "speed": 3,
+      "flagged": 726,
+      "clearanceMm": [
+        -73.5,
+        -49.7,
+        -35.8
+      ]
+    },
+    {
+      "speed": 3.3,
+      "flagged": 756,
+      "clearanceMm": [
+        -74.7,
+        -51.6,
+        -35.1
+      ]
+    },
+    {
+      "speed": 3.7,
+      "flagged": 808,
+      "clearanceMm": [
+        -74,
+        -53.6,
+        -33.2
+      ]
+    },
+    {
+      "speed": 4.5,
+      "flagged": 884,
+      "clearanceMm": [
+        -75.5,
+        -57.2,
+        -26.5
+      ]
+    },
+    {
+      "speed": 5.6,
+      "flagged": 936,
+      "clearanceMm": [
+        -75.2,
+        -57.1,
+        -15.1
+      ]
+    },
+    {
+      "speed": 6.9,
+      "flagged": 1048,
+      "clearanceMm": [
+        -78.3,
+        -63.8,
+        -22
+      ]
+    },
+    {
+      "speed": 8.1,
+      "flagged": 1166,
+      "clearanceMm": [
+        -79.3,
+        -70,
+        -26.2
+      ]
+    }
+  ]
+}

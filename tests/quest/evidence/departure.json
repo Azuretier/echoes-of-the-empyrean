@@ -1,0 +1,408 @@
+{
+  "launch": -12,
+  "landing": -14.600000000000001,
+  "results": [
+    {
+      "hz": 24,
+      "hold": true,
+      "succeeded": 33,
+      "total": 33,
+      "earliest": 7.336,
+      "latest": -0.597,
+      "recommended": 11,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.408
+      ],
+      "failures": []
+    },
+    {
+      "hz": 24,
+      "hold": false,
+      "succeeded": 10,
+      "total": 33,
+      "earliest": 1.736,
+      "latest": -0.597,
+      "recommended": 3,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.408
+      ],
+      "failures": [
+        2,
+        2.25,
+        2.5,
+        2.75,
+        3,
+        3.25,
+        3.5,
+        3.75,
+        4,
+        4.25,
+        4.5,
+        4.75,
+        5,
+        5.25,
+        5.5,
+        5.75,
+        6,
+        6.25,
+        6.5,
+        6.75,
+        7,
+        7.25,
+        7.5
+      ]
+    },
+    {
+      "hz": 30,
+      "hold": true,
+      "succeeded": 33,
+      "total": 33,
+      "earliest": 7.333,
+      "latest": -0.507,
+      "recommended": 11,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.43
+      ],
+      "failures": []
+    },
+    {
+      "hz": 30,
+      "hold": false,
+      "succeeded": 10,
+      "total": 33,
+      "earliest": 1.733,
+      "latest": -0.507,
+      "recommended": 3,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.43
+      ],
+      "failures": [
+        2,
+        2.25,
+        2.5,
+        2.75,
+        3,
+        3.25,
+        3.5,
+        3.75,
+        4,
+        4.25,
+        4.5,
+        4.75,
+        5,
+        5.25,
+        5.5,
+        5.75,
+        6,
+        6.25,
+        6.5,
+        6.75,
+        7,
+        7.25,
+        7.5
+      ]
+    },
+    {
+      "hz": 60,
+      "hold": true,
+      "succeeded": 33,
+      "total": 33,
+      "earliest": 7.426,
+      "latest": -0.507,
+      "recommended": 11,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.4
+      ],
+      "failures": []
+    },
+    {
+      "hz": 60,
+      "hold": false,
+      "succeeded": 10,
+      "total": 33,
+      "earliest": 1.733,
+      "latest": -0.507,
+      "recommended": 3,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.4
+      ],
+      "failures": [
+        2,
+        2.25,
+        2.5,
+        2.75,
+        3,
+        3.25,
+        3.5,
+        3.75,
+        4,
+        4.25,
+        4.5,
+        4.75,
+        5,
+        5.25,
+        5.5,
+        5.75,
+        6,
+        6.25,
+        6.5,
+        6.75,
+        7,
+        7.25,
+        7.5
+      ]
+    },
+    {
+      "hz": 120,
+      "hold": true,
+      "succeeded": 33,
+      "total": 33,
+      "earliest": 7.494,
+      "latest": -0.532,
+      "recommended": 11,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.4
+      ],
+      "failures": []
+    },
+    {
+      "hz": 120,
+      "hold": false,
+      "succeeded": 10,
+      "total": 33,
+      "earliest": 1.708,
+      "latest": -0.532,
+      "recommended": 3,
+      "noJump": [
+        0,
+        0,
+        -6.4
+      ],
+      "noJumpEndOfTick": [
+        0,
+        0,
+        -6.4
+      ],
+      "failures": [
+        2,
+        2.25,
+        2.5,
+        2.75,
+        3,
+        3.25,
+        3.5,
+        3.75,
+        4,
+        4.25,
+        4.5,
+        4.75,
+        5,
+        5.25,
+        5.5,
+        5.75,
+        6,
+        6.25,
+        6.5,
+        6.75,
+        7,
+        7.25,
+        7.5
+      ]
+    }
+  ],
+  "oblique": [
+    {
+      "angle": -5,
+      "start": 0.5,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.419,
+      "z": -20.822
+    },
+    {
+      "angle": -5,
+      "start": 1,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.977,
+      "z": -20.264
+    },
+    {
+      "angle": -5,
+      "start": 2,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 1.907,
+      "z": -19.334
+    },
+    {
+      "angle": -5,
+      "start": 3,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 2.93,
+      "z": -18.311
+    },
+    {
+      "angle": -3,
+      "start": 0.5,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.457,
+      "z": -20.806
+    },
+    {
+      "angle": -3,
+      "start": 1,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.923,
+      "z": -20.34
+    },
+    {
+      "angle": -3,
+      "start": 2,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 1.949,
+      "z": -19.315
+    },
+    {
+      "angle": -3,
+      "start": 3,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 2.974,
+      "z": -18.29
+    },
+    {
+      "angle": 3,
+      "start": 0.5,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.457,
+      "z": -20.806
+    },
+    {
+      "angle": 3,
+      "start": 1,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.923,
+      "z": -20.34
+    },
+    {
+      "angle": 3,
+      "start": 2,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 1.949,
+      "z": -19.315
+    },
+    {
+      "angle": 3,
+      "start": 3,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 2.974,
+      "z": -18.29
+    },
+    {
+      "angle": 5,
+      "start": 0.5,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.419,
+      "z": -20.822
+    },
+    {
+      "angle": 5,
+      "start": 1,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 0.977,
+      "z": -20.264
+    },
+    {
+      "angle": 5,
+      "start": 2,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 1.907,
+      "z": -19.334
+    },
+    {
+      "angle": 5,
+      "start": 3,
+      "ok": true,
+      "glide": true,
+      "jump": true,
+      "takeoff": 2.93,
+      "z": -18.311
+    }
+  ]
+}

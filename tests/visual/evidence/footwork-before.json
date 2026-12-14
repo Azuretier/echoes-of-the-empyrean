@@ -1,0 +1,1563 @@
+{
+  "secondsPerStep": 0.008333333333333333,
+  "secondsPerGait": 3,
+  "joints": 59,
+  "candidatesPerFoot": 914,
+  "contactMaxMm": 8,
+  "units": "millimetres, metres per second, degrees, seconds",
+  "gaits": [
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 0,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 4.5871,
+      "low": {
+        "n": 720,
+        "min": 0.4893,
+        "p50": 5.1175,
+        "p95": 69.7126,
+        "max": 70.9121
+      },
+      "onGround": {
+        "n": 374,
+        "min": 0.4893,
+        "p50": 2.3,
+        "p95": 4.5871,
+        "max": 6.8843
+      },
+      "driftPerStep": {
+        "n": 367,
+        "min": 0,
+        "p50": 0.0552,
+        "p95": 1.5293,
+        "max": 13.2089
+      },
+      "driftAsPercentOfTravel": 3.5905
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 30,
+      "samples": 720,
+      "airSamples": 63,
+      "worstGapMm": 16.2897,
+      "low": {
+        "n": 720,
+        "min": 0.6665,
+        "p50": 17.4874,
+        "p95": 59.5817,
+        "max": 60.0653
+      },
+      "onGround": {
+        "n": 297,
+        "min": 0.6665,
+        "p50": 2.3,
+        "p95": 5.0252,
+        "max": 6.9473
+      },
+      "driftPerStep": {
+        "n": 290,
+        "min": 0,
+        "p50": 0.0677,
+        "p95": 4.2368,
+        "max": 14.7374
+      },
+      "driftAsPercentOfTravel": 6.1058
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 45,
+      "samples": 720,
+      "airSamples": 91,
+      "worstGapMm": 18.6698,
+      "low": {
+        "n": 720,
+        "min": 0.5716,
+        "p50": 20.4657,
+        "p95": 55.3126,
+        "max": 55.7107
+      },
+      "onGround": {
+        "n": 269,
+        "min": 0.5716,
+        "p50": 2.3,
+        "p95": 6.2505,
+        "max": 7.5824
+      },
+      "driftPerStep": {
+        "n": 262,
+        "min": 0,
+        "p50": 0.0644,
+        "p95": 13.5287,
+        "max": 16.5458
+      },
+      "driftAsPercentOfTravel": 8.8723
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 90,
+      "samples": 720,
+      "airSamples": 119,
+      "worstGapMm": 20.6985,
+      "low": {
+        "n": 720,
+        "min": 0.9927,
+        "p50": 22.1388,
+        "p95": 48.7325,
+        "max": 48.9677
+      },
+      "onGround": {
+        "n": 241,
+        "min": 0.9927,
+        "p50": 0.9927,
+        "p95": 5.7579,
+        "max": 6.8437
+      },
+      "driftPerStep": {
+        "n": 234,
+        "min": 0,
+        "p50": 0,
+        "p95": 16.1256,
+        "max": 18.4741
+      },
+      "driftAsPercentOfTravel": 17.065
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 120,
+      "samples": 720,
+      "airSamples": 112,
+      "worstGapMm": 21.8286,
+      "low": {
+        "n": 720,
+        "min": 0.6325,
+        "p50": 22.6898,
+        "p95": 50.3982,
+        "max": 50.7116
+      },
+      "onGround": {
+        "n": 248,
+        "min": 0.6325,
+        "p50": 2.2007,
+        "p95": 6.669,
+        "max": 7.5983
+      },
+      "driftPerStep": {
+        "n": 241,
+        "min": 0,
+        "p50": 0.0112,
+        "p95": 16.5735,
+        "max": 18.5044
+      },
+      "driftAsPercentOfTravel": 16.2163
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 135,
+      "samples": 720,
+      "airSamples": 105,
+      "worstGapMm": 20.9447,
+      "low": {
+        "n": 720,
+        "min": 0.5347,
+        "p50": 22.4211,
+        "p95": 55.454,
+        "max": 55.8427
+      },
+      "onGround": {
+        "n": 255,
+        "min": 0.5347,
+        "p50": 2.3,
+        "p95": 5.7115,
+        "max": 7.0351
+      },
+      "driftPerStep": {
+        "n": 248,
+        "min": 0,
+        "p50": 0.0108,
+        "p95": 15.5573,
+        "max": 17.6592
+      },
+      "driftAsPercentOfTravel": 11.7536
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 150,
+      "samples": 720,
+      "airSamples": 77,
+      "worstGapMm": 20.1873,
+      "low": {
+        "n": 720,
+        "min": 0.5019,
+        "p50": 20.444,
+        "p95": 60.1646,
+        "max": 60.6147
+      },
+      "onGround": {
+        "n": 283,
+        "min": 0.5019,
+        "p50": 2.3,
+        "p95": 6.2672,
+        "max": 7.9016
+      },
+      "driftPerStep": {
+        "n": 276,
+        "min": 0,
+        "p50": 0.0125,
+        "p95": 16.4592,
+        "max": 18.2236
+      },
+      "driftAsPercentOfTravel": 11.4146
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": 180,
+      "samples": 720,
+      "airSamples": 28,
+      "worstGapMm": 13.2443,
+      "low": {
+        "n": 720,
+        "min": 0.6357,
+        "p50": 13.6495,
+        "p95": 71.1839,
+        "max": 72.1296
+      },
+      "onGround": {
+        "n": 332,
+        "min": 0.6357,
+        "p50": 2.3,
+        "p95": 3.7441,
+        "max": 6.7907
+      },
+      "driftPerStep": {
+        "n": 325,
+        "min": 0,
+        "p50": 0.0112,
+        "p95": 4.7353,
+        "max": 16.0057
+      },
+      "driftAsPercentOfTravel": 4.7712
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": -45,
+      "samples": 720,
+      "airSamples": 91,
+      "worstGapMm": 18.6698,
+      "low": {
+        "n": 720,
+        "min": 0.5716,
+        "p50": 20.4657,
+        "p95": 55.3126,
+        "max": 55.7107
+      },
+      "onGround": {
+        "n": 269,
+        "min": 0.5716,
+        "p50": 2.3,
+        "p95": 6.2505,
+        "max": 7.5824
+      },
+      "driftPerStep": {
+        "n": 262,
+        "min": 0,
+        "p50": 0.0644,
+        "p95": 13.5287,
+        "max": 16.5458
+      },
+      "driftAsPercentOfTravel": 8.9232
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": -90,
+      "samples": 720,
+      "airSamples": 119,
+      "worstGapMm": 20.6985,
+      "low": {
+        "n": 720,
+        "min": 0.9927,
+        "p50": 22.1388,
+        "p95": 48.7325,
+        "max": 48.9677
+      },
+      "onGround": {
+        "n": 241,
+        "min": 0.9927,
+        "p50": 0.9927,
+        "p95": 5.7579,
+        "max": 6.8437
+      },
+      "driftPerStep": {
+        "n": 234,
+        "min": 0,
+        "p50": 0,
+        "p95": 16.1256,
+        "max": 18.4741
+      },
+      "driftAsPercentOfTravel": 17.3434
+    },
+    {
+      "action": "walk",
+      "speed": 1.8,
+      "stride": 1.5,
+      "angle": -135,
+      "samples": 720,
+      "airSamples": 105,
+      "worstGapMm": 20.9447,
+      "low": {
+        "n": 720,
+        "min": 0.5347,
+        "p50": 22.4211,
+        "p95": 55.454,
+        "max": 55.8427
+      },
+      "onGround": {
+        "n": 255,
+        "min": 0.5347,
+        "p50": 2.3,
+        "p95": 5.7115,
+        "max": 7.0351
+      },
+      "driftPerStep": {
+        "n": 248,
+        "min": 0,
+        "p50": 0.0108,
+        "p95": 15.5573,
+        "max": 17.6592
+      },
+      "driftAsPercentOfTravel": 11.8167
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 0,
+      "samples": 720,
+      "airSamples": 166,
+      "worstGapMm": 123.4788,
+      "low": {
+        "n": 720,
+        "min": 0.5196,
+        "p50": 123.9505,
+        "p95": 286.2863,
+        "max": 288.3565
+      },
+      "onGround": {
+        "n": 194,
+        "min": 0.5196,
+        "p50": 2.3,
+        "p95": 2.3,
+        "max": 7.7915
+      },
+      "driftPerStep": {
+        "n": 184,
+        "min": 0,
+        "p50": 0.2449,
+        "p95": 4.2753,
+        "max": 5.316
+      },
+      "driftAsPercentOfTravel": 2.4477
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 30,
+      "samples": 720,
+      "airSamples": 211,
+      "worstGapMm": 117.3117,
+      "low": {
+        "n": 720,
+        "min": 0.5715,
+        "p50": 118.534,
+        "p95": 236.6984,
+        "max": 238.4283
+      },
+      "onGround": {
+        "n": 149,
+        "min": 0.5715,
+        "p50": 2.3,
+        "p95": 3.8042,
+        "max": 7.6051
+      },
+      "driftPerStep": {
+        "n": 139,
+        "min": 0,
+        "p50": 0.3282,
+        "p95": 5.1866,
+        "max": 7.419
+      },
+      "driftAsPercentOfTravel": 3.2418
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 45,
+      "samples": 720,
+      "airSamples": 227,
+      "worstGapMm": 112.0749,
+      "low": {
+        "n": 720,
+        "min": 0.6013,
+        "p50": 112.8116,
+        "p95": 214.5158,
+        "max": 216.0292
+      },
+      "onGround": {
+        "n": 133,
+        "min": 0.6013,
+        "p50": 2.3,
+        "p95": 6.0796,
+        "max": 7.9707
+      },
+      "driftPerStep": {
+        "n": 123,
+        "min": 0,
+        "p50": 0.5278,
+        "p95": 4.8285,
+        "max": 10.3028
+      },
+      "driftAsPercentOfTravel": 3.6075
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 90,
+      "samples": 720,
+      "airSamples": 249,
+      "worstGapMm": 108.942,
+      "low": {
+        "n": 720,
+        "min": 0.9927,
+        "p50": 109.5709,
+        "p95": 198.8344,
+        "max": 199.953
+      },
+      "onGround": {
+        "n": 111,
+        "min": 0.9927,
+        "p50": 0.9927,
+        "p95": 5.6443,
+        "max": 7.9738
+      },
+      "driftPerStep": {
+        "n": 101,
+        "min": 0,
+        "p50": 0,
+        "p95": 8.9759,
+        "max": 19.9364
+      },
+      "driftAsPercentOfTravel": 2.3737
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 120,
+      "samples": 720,
+      "airSamples": 246,
+      "worstGapMm": 115.0352,
+      "low": {
+        "n": 720,
+        "min": 0.6325,
+        "p50": 116.0739,
+        "p95": 211.8724,
+        "max": 213.1373
+      },
+      "onGround": {
+        "n": 114,
+        "min": 0.6325,
+        "p50": 2.1834,
+        "p95": 5.6489,
+        "max": 7.8114
+      },
+      "driftPerStep": {
+        "n": 104,
+        "min": 0,
+        "p50": 0.0423,
+        "p95": 4.8166,
+        "max": 16.7456
+      },
+      "driftAsPercentOfTravel": 1.5775
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 135,
+      "samples": 720,
+      "airSamples": 236,
+      "worstGapMm": 120.4251,
+      "low": {
+        "n": 720,
+        "min": 0.5347,
+        "p50": 121.5627,
+        "p95": 227.195,
+        "max": 228.6193
+      },
+      "onGround": {
+        "n": 124,
+        "min": 0.5347,
+        "p50": 2.3,
+        "p95": 5.133,
+        "max": 7.9562
+      },
+      "driftPerStep": {
+        "n": 114,
+        "min": 0,
+        "p50": 0.0487,
+        "p95": 4.7459,
+        "max": 16.7455
+      },
+      "driftAsPercentOfTravel": 1.4841
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 150,
+      "samples": 720,
+      "airSamples": 225,
+      "worstGapMm": 126.458,
+      "low": {
+        "n": 720,
+        "min": 0.5019,
+        "p50": 127.4629,
+        "p95": 247.2785,
+        "max": 248.795
+      },
+      "onGround": {
+        "n": 135,
+        "min": 0.5019,
+        "p50": 2.3,
+        "p95": 4.632,
+        "max": 7.7595
+      },
+      "driftPerStep": {
+        "n": 125,
+        "min": 0,
+        "p50": 0.0408,
+        "p95": 2.7112,
+        "max": 13.4516
+      },
+      "driftAsPercentOfTravel": 1.046
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": 180,
+      "samples": 720,
+      "airSamples": 192,
+      "worstGapMm": 137.6377,
+      "low": {
+        "n": 720,
+        "min": 0.6357,
+        "p50": 138.5222,
+        "p95": 295.5334,
+        "max": 297.5046
+      },
+      "onGround": {
+        "n": 168,
+        "min": 0.6357,
+        "p50": 2.3,
+        "p95": 2.3,
+        "max": 7.2023
+      },
+      "driftPerStep": {
+        "n": 158,
+        "min": 0,
+        "p50": 0.0404,
+        "p95": 0.2784,
+        "max": 7.703
+      },
+      "driftAsPercentOfTravel": 0.4005
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": -45,
+      "samples": 720,
+      "airSamples": 227,
+      "worstGapMm": 112.0749,
+      "low": {
+        "n": 720,
+        "min": 0.6013,
+        "p50": 112.8116,
+        "p95": 214.5158,
+        "max": 216.0292
+      },
+      "onGround": {
+        "n": 133,
+        "min": 0.6013,
+        "p50": 2.3,
+        "p95": 6.0796,
+        "max": 7.9707
+      },
+      "driftPerStep": {
+        "n": 123,
+        "min": 0,
+        "p50": 0.5278,
+        "p95": 4.8285,
+        "max": 10.3028
+      },
+      "driftAsPercentOfTravel": 3.6038
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": -90,
+      "samples": 720,
+      "airSamples": 249,
+      "worstGapMm": 108.942,
+      "low": {
+        "n": 720,
+        "min": 0.9927,
+        "p50": 109.5709,
+        "p95": 198.8344,
+        "max": 199.953
+      },
+      "onGround": {
+        "n": 111,
+        "min": 0.9927,
+        "p50": 0.9927,
+        "p95": 5.6443,
+        "max": 7.9738
+      },
+      "driftPerStep": {
+        "n": 101,
+        "min": 0,
+        "p50": 0,
+        "p95": 8.9759,
+        "max": 19.9364
+      },
+      "driftAsPercentOfTravel": 2.369
+    },
+    {
+      "action": "run",
+      "speed": 5.6,
+      "stride": 3.2,
+      "angle": -135,
+      "samples": 720,
+      "airSamples": 236,
+      "worstGapMm": 120.4251,
+      "low": {
+        "n": 720,
+        "min": 0.5347,
+        "p50": 121.5627,
+        "p95": 227.195,
+        "max": 228.6193
+      },
+      "onGround": {
+        "n": 124,
+        "min": 0.5347,
+        "p50": 2.3,
+        "p95": 5.133,
+        "max": 7.9562
+      },
+      "driftPerStep": {
+        "n": 114,
+        "min": 0,
+        "p50": 0.0487,
+        "p95": 4.7459,
+        "max": 16.2539
+      },
+      "driftAsPercentOfTravel": 1.4802
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 0,
+      "samples": 720,
+      "airSamples": 207,
+      "worstGapMm": 184.8149,
+      "low": {
+        "n": 720,
+        "min": 0.6036,
+        "p50": 186.5084,
+        "p95": 382.2608,
+        "max": 384.9967
+      },
+      "onGround": {
+        "n": 153,
+        "min": 0.6036,
+        "p50": 2.3,
+        "p95": 2.3,
+        "max": 7.5037
+      },
+      "driftPerStep": {
+        "n": 142,
+        "min": 0,
+        "p50": 0.2399,
+        "p95": 7.0092,
+        "max": 7.2249
+      },
+      "driftAsPercentOfTravel": 2.3119
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 30,
+      "samples": 720,
+      "airSamples": 241,
+      "worstGapMm": 169.5772,
+      "low": {
+        "n": 720,
+        "min": 0.5079,
+        "p50": 170.8784,
+        "p95": 316.8744,
+        "max": 319.1421
+      },
+      "onGround": {
+        "n": 119,
+        "min": 0.5079,
+        "p50": 2.3,
+        "p95": 6.0146,
+        "max": 7.8753
+      },
+      "driftPerStep": {
+        "n": 105,
+        "min": 0,
+        "p50": 0.4357,
+        "p95": 8.7481,
+        "max": 9.1974
+      },
+      "driftAsPercentOfTravel": 3.255
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 45,
+      "samples": 720,
+      "airSamples": 258,
+      "worstGapMm": 160.2687,
+      "low": {
+        "n": 720,
+        "min": 0.4951,
+        "p50": 161.2483,
+        "p95": 287.9451,
+        "max": 289.7882
+      },
+      "onGround": {
+        "n": 102,
+        "min": 0.4951,
+        "p50": 2.3,
+        "p95": 5.2094,
+        "max": 7.6716
+      },
+      "driftPerStep": {
+        "n": 90,
+        "min": 0,
+        "p50": 0.4424,
+        "p95": 8.9677,
+        "max": 9.1591
+      },
+      "driftAsPercentOfTravel": 3.6554
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 90,
+      "samples": 720,
+      "airSamples": 275,
+      "worstGapMm": 149.8272,
+      "low": {
+        "n": 720,
+        "min": 0.9927,
+        "p50": 150.8823,
+        "p95": 261.6045,
+        "max": 262.9112
+      },
+      "onGround": {
+        "n": 85,
+        "min": 0.9927,
+        "p50": 0.9927,
+        "p95": 6.2508,
+        "max": 7.3586
+      },
+      "driftPerStep": {
+        "n": 74,
+        "min": 0,
+        "p50": 0,
+        "p95": 8.3969,
+        "max": 13.6983
+      },
+      "driftAsPercentOfTravel": 1.4285
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 120,
+      "samples": 720,
+      "airSamples": 271,
+      "worstGapMm": 158.4149,
+      "low": {
+        "n": 720,
+        "min": 0.6325,
+        "p50": 159.3038,
+        "p95": 278.7773,
+        "max": 280.2477
+      },
+      "onGround": {
+        "n": 89,
+        "min": 0.6325,
+        "p50": 1.2024,
+        "p95": 6.1504,
+        "max": 7.4881
+      },
+      "driftPerStep": {
+        "n": 78,
+        "min": 0,
+        "p50": 0.0703,
+        "p95": 8.6594,
+        "max": 13.8185
+      },
+      "driftAsPercentOfTravel": 1.362
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 135,
+      "samples": 720,
+      "airSamples": 264,
+      "worstGapMm": 167.0058,
+      "low": {
+        "n": 720,
+        "min": 0.5347,
+        "p50": 167.4085,
+        "p95": 298.8756,
+        "max": 300.6593
+      },
+      "onGround": {
+        "n": 96,
+        "min": 0.5347,
+        "p50": 1.9529,
+        "p95": 5.7651,
+        "max": 7.7307
+      },
+      "driftPerStep": {
+        "n": 85,
+        "min": 0,
+        "p50": 0.0722,
+        "p95": 5.8007,
+        "max": 13.5207
+      },
+      "driftAsPercentOfTravel": 1.0257
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 150,
+      "samples": 720,
+      "airSamples": 253,
+      "worstGapMm": 177.1323,
+      "low": {
+        "n": 720,
+        "min": 0.5019,
+        "p50": 178.9672,
+        "p95": 325.4813,
+        "max": 327.2579
+      },
+      "onGround": {
+        "n": 107,
+        "min": 0.5019,
+        "p50": 2.3,
+        "p95": 5.5965,
+        "max": 7.4296
+      },
+      "driftPerStep": {
+        "n": 96,
+        "min": 0,
+        "p50": 0.08,
+        "p95": 3.6446,
+        "max": 10.3226
+      },
+      "driftAsPercentOfTravel": 0.7245
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": 180,
+      "samples": 720,
+      "airSamples": 225,
+      "worstGapMm": 198.9275,
+      "low": {
+        "n": 720,
+        "min": 0.6357,
+        "p50": 199.5852,
+        "p95": 389.2436,
+        "max": 391.4712
+      },
+      "onGround": {
+        "n": 135,
+        "min": 0.6357,
+        "p50": 2.3,
+        "p95": 2.3,
+        "max": 7.5018
+      },
+      "driftPerStep": {
+        "n": 124,
+        "min": 0,
+        "p50": 0.0676,
+        "p95": 0.3152,
+        "max": 6.9672
+      },
+      "driftAsPercentOfTravel": 0.3454
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": -45,
+      "samples": 720,
+      "airSamples": 258,
+      "worstGapMm": 160.2687,
+      "low": {
+        "n": 720,
+        "min": 0.4951,
+        "p50": 161.2483,
+        "p95": 287.9451,
+        "max": 289.7882
+      },
+      "onGround": {
+        "n": 102,
+        "min": 0.4951,
+        "p50": 2.3,
+        "p95": 5.2094,
+        "max": 7.6716
+      },
+      "driftPerStep": {
+        "n": 90,
+        "min": 0,
+        "p50": 0.4424,
+        "p95": 8.9677,
+        "max": 9.1591
+      },
+      "driftAsPercentOfTravel": 3.6599
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": -90,
+      "samples": 720,
+      "airSamples": 275,
+      "worstGapMm": 149.8272,
+      "low": {
+        "n": 720,
+        "min": 0.9927,
+        "p50": 150.8823,
+        "p95": 261.6045,
+        "max": 262.9112
+      },
+      "onGround": {
+        "n": 85,
+        "min": 0.9927,
+        "p50": 0.9927,
+        "p95": 6.2508,
+        "max": 7.3586
+      },
+      "driftPerStep": {
+        "n": 74,
+        "min": 0,
+        "p50": 0,
+        "p95": 9.3271,
+        "max": 14.8545
+      },
+      "driftAsPercentOfTravel": 1.4346
+    },
+    {
+      "action": "sprint",
+      "speed": 8.1,
+      "stride": 4.300000000000001,
+      "angle": -135,
+      "samples": 720,
+      "airSamples": 264,
+      "worstGapMm": 167.0058,
+      "low": {
+        "n": 720,
+        "min": 0.5347,
+        "p50": 167.4085,
+        "p95": 298.8756,
+        "max": 300.6593
+      },
+      "onGround": {
+        "n": 96,
+        "min": 0.5347,
+        "p50": 1.9529,
+        "p95": 5.7651,
+        "max": 7.7307
+      },
+      "driftPerStep": {
+        "n": 85,
+        "min": 0,
+        "p50": 0.0722,
+        "p95": 5.5363,
+        "max": 13.1057
+      },
+      "driftAsPercentOfTravel": 1.0196
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 0,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 30,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 45,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 90,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 120,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 135,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 150,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": 180,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": -45,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": -90,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    },
+    {
+      "action": "guard",
+      "speed": 2.1,
+      "stride": 1.6342105263157896,
+      "angle": -135,
+      "samples": 720,
+      "airSamples": 0,
+      "worstGapMm": 1.4897,
+      "low": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "onGround": {
+        "n": 720,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      },
+      "driftPerStep": {
+        "n": 720,
+        "min": 17.5,
+        "p50": 17.5,
+        "p95": 17.5,
+        "max": 17.5
+      },
+      "driftAsPercentOfTravel": 100
+    }
+  ],
+  "poses": [
+    {
+      "action": "idle",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.4897,
+        "p95": 1.4897,
+        "max": 1.4897
+      }
+    },
+    {
+      "action": "land",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.4897,
+        "p95": 1.4897,
+        "max": 1.4897
+      }
+    },
+    {
+      "action": "dodge",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 2.3,
+        "p50": 69.3888,
+        "p95": 109.2398,
+        "max": 110.0844
+      }
+    },
+    {
+      "action": "attack1",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.1583,
+        "p50": 2.3,
+        "p95": 32.669,
+        "max": 40.1579
+      }
+    },
+    {
+      "action": "attack2",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.1583,
+        "p50": 2.3,
+        "p95": 32.669,
+        "max": 40.1579
+      }
+    },
+    {
+      "action": "attack3",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 0.6169,
+        "p50": 2.3,
+        "p95": 123.1439,
+        "max": 138.4868
+      }
+    },
+    {
+      "action": "guard",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      }
+    },
+    {
+      "action": "q",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.1583,
+        "p50": 2.3,
+        "p95": 32.669,
+        "max": 40.1579
+      }
+    },
+    {
+      "action": "e",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.6555,
+        "p95": 1.6555,
+        "max": 1.6555
+      }
+    },
+    {
+      "action": "r",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.6555,
+        "p95": 1.6555,
+        "max": 1.6555
+      }
+    },
+    {
+      "action": "hit",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.4897,
+        "p95": 1.4897,
+        "max": 1.4897
+      }
+    },
+    {
+      "action": "death",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 0.4964,
+        "p50": 0.5511,
+        "p95": 2.3,
+        "max": 2.3
+      }
+    },
+    {
+      "action": "victory",
+      "display": -1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.4897,
+        "p95": 1.4897,
+        "max": 1.4897
+      }
+    },
+    {
+      "action": "idle",
+      "display": 0,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.4897,
+        "p95": 1.4897,
+        "max": 1.4897
+      }
+    },
+    {
+      "action": "idle",
+      "display": 1,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 2.1719,
+        "p95": 2.1719,
+        "max": 2.1719
+      }
+    },
+    {
+      "action": "idle",
+      "display": 2,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.4897,
+        "p95": 1.4897,
+        "max": 1.4897
+      }
+    },
+    {
+      "action": "idle",
+      "display": 3,
+      "low": {
+        "n": 242,
+        "min": 1.4897,
+        "p50": 1.4897,
+        "p95": 1.4897,
+        "max": 1.4897
+      }
+    }
+  ]
+}

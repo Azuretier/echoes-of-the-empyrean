@@ -1,0 +1,38 @@
+.atlas{display:block;background:radial-gradient(ellipse at 29% 52%,#103d55eb,#071934eb 49%,#030c1af7 100%);isolation:isolate}
+.atlas:before{content:'';pointer-events:none;position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 53% 18%,#90daff14,transparent 58%),linear-gradient(116deg,transparent 16%,#8bd5ff0b 21%,transparent 24%,#b6d9f205 38%,transparent 42%);opacity:.81}
+.atlas>.round{position:absolute;right:3.8vw;top:4.8vh;z-index:3}
+.atlas>.chapter{pointer-events:none;z-index:2}
+.mapDial{position:absolute;left:31.4vw;top:49.2vh;width:min(57vw,89.5vh);height:auto;aspect-ratio:780/800;transform:translate(-50%,-50%)}
+.chartPaper{width:100%;height:100%;overflow:visible}
+/* Include the narrow gap between the engraved disc and its name. */
+.mapNode{cursor:pointer;pointer-events:bounding-box;transition:filter .18s}
+.mapNode:hover{filter:drop-shadow(0 0 8px #ffe9b075)}
+.mapNode:hover text,.mapNode[aria-pressed=true] text{fill:var(--gl)}
+.mapNode text{font:600 20px var(--serif);letter-spacing:.08em;paint-order:stroke;stroke:#061931;stroke-width:5px;stroke-linejoin:round}
+.mapNode .pulseCircle{animation:chartArc 2.3s ease-in-out infinite}
+@keyframes chartArc{0%,100%{opacity:.18}50%{opacity:.8}}
+.mapLog{position:absolute;width:min(31.2vw,29rem);right:6.1vw;top:49.5%;transform:translateY(-50%);font-size:1rem;letter-spacing:.075em;line-height:1.92}
+.mapLog header,.mapKeys{display:flex;justify-content:space-between;align-items:center}
+.mapLog nav button{color:var(--g);width:2.6rem;height:2.5rem}
+.mapLog nav button .mark{width:1.14em}
+.mapLog h2{letter-spacing:.19em;font-size:1.99em}
+.mapLog .rule{margin:.56em 0 .9em}
+.mapLog .elevation{font-size:.89em;color:var(--muted);margin-top:.22em}
+.mapIntro{color:#ebf4ff;min-height:5.8em}
+.mapLog h3,.mapLog .legend{display:flex;align-items:center;gap:.63em}
+.mapLog h3{line-height:1.7;font-size:1.07em;color:var(--g);margin:1.34em 0 .31em}
+.mapLog h3 .mark{width:1.11em;height:1.11em}
+.mapLog .recollection{font-size:.96em;color:#f3f2e5;letter-spacing:.08em;padding-left:.12em}
+.mapLog footer{display:block;margin-top:1.93em}
+.mapLog .primary{width:100%;font-size:1em}
+.mapLog .legend{white-space:nowrap;justify-content:center;color:#c4ddea;letter-spacing:.09em;font-size:.88em;margin-top:1.1em}
+.mapLog .legend .mark{color:var(--g);height:1.12em}
+.mapLegend,.mapKeys{position:absolute;bottom:3.33vh}
+.mapKeys{right:6.1vw;gap:1.53em}
+.mapLegend{left:3.6vw;font-size:.85rem;display:flex;align-items:center;color:var(--muted);gap:.68em;line-height:2.3}
+.mapLegend b{width:.67em;height:.67em;transform:rotate(45deg);background:var(--g)}
+.mapLegend i{width:.86em;height:1.02em;clip-path:polygon(50% 0,100% 100%,50% 79%,0 100%);background:#98edff}
+.sealText{color:#efceb2;font-size:.91em}
+@media(max-aspect-ratio:3/2){.mapLog{right:4vw;width:34vw}.mapDial{left:30vw}.mapKeys{right:4vw}}
+@media(max-height:510px){.mapLog{font-size:.86rem;line-height:1.6}.mapLog .rule{margin:.36rem 0}.mapLog h3{margin-top:.82em}.mapLog footer{margin-top:1.1em}.mapKeys,.mapLegend{bottom:1.76vh}}
+@media(prefers-reduced-motion:reduce){.mapNode .pulseCircle{animation:none}}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>リュシア　3Dモデルの書き出し</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{max-width:44em;margin:12vh auto;background:#091c2b;color:#f8f6ef;font:17px/1.85 serif;padding:2em}h1{font-weight:400;letter-spacing:.13em}small,a{color:#f5d693}button{background:#f5d693;color:#102130;font:inherit;padding:.45em 2em;border:none}button:disabled{opacity:.5}button:enabled{cursor:pointer}p{margin:2em 0}</style>
+</head>
+<body>
+<small>ECHOES OF THE EMPYREAN</small>
+<h1>星騎士 リュシア</h1>
+<p>本編の初期外見と動きから、交換用の glTF 2.0 モデルを作ります。目や髪の見え方はゲーム専用のシェーダーに依存するため、交換用には色をテクスチャと頂点に記録します。描画の基準は本編の「星装の間」です。</p>
+<button id="build">GLB を作成</button>
+<p id="status" aria-live="polite"></p>
+<a download="Lucia.glb" id="download" hidden>Lucia.glb を保存</a>
+<script type="module">
+import {buildModel} from './model.mjs'
+const build=document.querySelector('#build'),status=document.querySelector('#status'),download=document.querySelector('#download')
+window.model=buildModel
+build.onclick=async()=>{
+ build.disabled=true
+ status.textContent='顔と瞳の色、髪、刺繍、動きを記録しています。'
+ try{
+   const {url,file}=await buildModel()
+   download.href=url
+   download.hidden=false
+   status.textContent='書き出しが終わりました。ファイルサイズは '+(file.size/1048576).toFixed(2)+' MiB です。'
+ }catch(e){status.textContent=String(e);console.error(e);build.disabled=false}
+}
+</script>
+</body>
+</html>

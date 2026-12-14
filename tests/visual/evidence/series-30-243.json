@@ -1,0 +1,226 @@
+{
+  "order": "243",
+  "rate": 30,
+  "frames": 10231,
+  "state": "ending",
+  "actionStarts": 527,
+  "sampleCount": {
+    "run": 1194,
+    "jump": 68,
+    "glide": 14,
+    "land": 24,
+    "r": 486,
+    "walk": 58,
+    "q": 907,
+    "attack1": 1661,
+    "dodge": 1021,
+    "attack2": 1552,
+    "attack3": 1448,
+    "idle": 274,
+    "flight": 1340,
+    "hit": 23,
+    "victory": 161
+  },
+  "hitCount": 333,
+  "verticesPerSole": 914,
+  "thresholdsMm": {
+    "boot": 1,
+    "leg": 0,
+    "arm": 3
+  },
+  "flagged": {
+    "bootBelow": 0,
+    "legsFlagged": 0,
+    "armsFlagged": 0,
+    "forearmChangesOver90Degrees": 0
+  },
+  "results": {
+    "headingChangeDeg": {
+      "count": 10231,
+      "minimum": 0,
+      "median": 0,
+      "p95": 19.1075,
+      "p99": 37.8152,
+      "max": 37.8152,
+      "at": {
+        "n": 5997,
+        "previous": "attack2",
+        "action": "run",
+        "phase": 0.2303,
+        "speed": 2.9985,
+        "tick": 0.0333,
+        "part": ""
+      }
+    },
+    "elbowFlexDeg": {
+      "count": 20462,
+      "minimum": 12.5172,
+      "median": 73.945,
+      "p95": 122.846,
+      "p99": 127.9415,
+      "max": 141.4179,
+      "at": {
+        "n": 183,
+        "previous": "r",
+        "action": "r",
+        "phase": 0.2133,
+        "speed": 0,
+        "tick": 0.0333,
+        "part": "forearm.R"
+      }
+    },
+    "armProxyOverlapMm": {
+      "count": 10231,
+      "minimum": -104.7632,
+      "median": -71.7575,
+      "p95": -39.7811,
+      "p99": -18.2465,
+      "max": -18.2465,
+      "at": {
+        "n": 249,
+        "previous": "attack1",
+        "action": "attack1",
+        "phase": 0.6851,
+        "speed": 0,
+        "tick": 0.0333,
+        "part": "brachium.R-chest"
+      }
+    },
+    "legProxyOverlapMm": {
+      "count": 10231,
+      "minimum": -298.1743,
+      "median": -163.2237,
+      "p95": -73.5062,
+      "p99": -45.0602,
+      "max": -44.3952,
+      "at": {
+        "n": 1052,
+        "previous": "idle",
+        "action": "idle",
+        "phase": 0.4792,
+        "speed": 0,
+        "tick": 0.0333,
+        "part": "thigh-thigh"
+      }
+    },
+    "bootPenetrationMm": {
+      "count": 9384,
+      "minimum": -18822.1532,
+      "median": -2.3,
+      "p95": -1.1583,
+      "p99": -1.1583,
+      "max": -0.5158,
+      "at": {
+        "n": 341,
+        "previous": "attack3",
+        "action": "attack3",
+        "phase": 0.3704,
+        "speed": 0.0017,
+        "tick": 0.0333,
+        "part": ""
+      }
+    },
+    "elbowTravelMm": {
+      "count": 20460,
+      "minimum": 0,
+      "median": 38.7488,
+      "p95": 198.9872,
+      "p99": 280.2869,
+      "max": 360.2057,
+      "at": {
+        "n": 4109,
+        "previous": "attack3",
+        "action": "attack3",
+        "phase": 0.5787,
+        "speed": 0.0125,
+        "tick": 0.0333,
+        "part": "forearm.R"
+      }
+    },
+    "upperArmLocalDeg": {
+      "count": 20460,
+      "minimum": 0,
+      "median": 4.567,
+      "p95": 37.1074,
+      "p99": 47.6861,
+      "max": 56.1779,
+      "at": {
+        "n": 4109,
+        "previous": "attack3",
+        "action": "attack3",
+        "phase": 0.5787,
+        "speed": 0.0125,
+        "tick": 0.0333,
+        "part": "brachium.R"
+      }
+    },
+    "forearmLocalDeg": {
+      "count": 20460,
+      "minimum": 0,
+      "median": 6.1743,
+      "p95": 36.991,
+      "p99": 49.9252,
+      "max": 72.8934,
+      "at": {
+        "n": 6744,
+        "previous": "q",
+        "action": "q",
+        "phase": 0.457,
+        "speed": 1.5898,
+        "tick": 0.0333,
+        "part": "forearm.R"
+      }
+    },
+    "forearmBodyDeg": {
+      "count": 20460,
+      "minimum": 0,
+      "median": 8.1659,
+      "p95": 45.9087,
+      "p99": 54.1004,
+      "max": 68.533,
+      "at": {
+        "n": 6744,
+        "previous": "q",
+        "action": "q",
+        "phase": 0.457,
+        "speed": 1.5898,
+        "tick": 0.0333,
+        "part": "forearm.R"
+      }
+    },
+    "rightWristErrorAtContactMm": {
+      "count": 333,
+      "minimum": 0,
+      "median": 0,
+      "p95": 5.7457,
+      "p99": 5.7457,
+      "max": 5.7457,
+      "at": {
+        "n": 8147,
+        "previous": "attack3",
+        "action": "attack3",
+        "phase": 0.5787,
+        "speed": 0,
+        "tick": 0.0167,
+        "part": ""
+      }
+    },
+    "headingErrorAtContactDeg": {
+      "count": 333,
+      "minimum": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "max": 0,
+      "at": {
+        "n": 200,
+        "previous": "r",
+        "action": "r",
+        "phase": 0.6533,
+        "speed": 0,
+        "tick": 0.0167,
+        "part": ""
+      }
+    }
+  }
+}

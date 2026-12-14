@@ -1,0 +1,13 @@
+node_modules/
+dist/
+Echoes.html
+Echoes-Benchmark.html
+*.tsbuildinfo
+.env*
+*.log
+.audio-cache/
+__pycache__/
+*.pyc
+tools/fonts/
+verify-model/
+.DS_Store

@@ -1,0 +1,39 @@
+@font-face{font-family:Kaname;src:url(../art/Kaname.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Orbis;src:url(../art/Orbis.woff2) format("woff2");font-weight:400 900;font-display:swap}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:dark;font:clamp(14px,1.12vw,18px)/1.78 Kaname,"Yu Mincho",serif;color:#fff2d4;background:#051421;--gold:#e5c585}
+body{margin:0;display:grid;place-items:center;min-height:100vh;background:radial-gradient(ellipse at 56% -9%,#15436069,transparent 64%),linear-gradient(154deg,#091c2a,#021326 64%,#091d29)}
+main{width:min(1120px,90vw);margin:4vh auto}
+header span{font:.78rem Orbis,serif;letter-spacing:.31em;color:var(--gold)}
+h1{font-weight:400;font-size:clamp(21px,2.2rem,3.5vw);letter-spacing:.12em;margin:.27em auto .83em}
+i{font:normal .56em Georgia,serif;color:var(--gold);margin:0 .5em;vertical-align:17%}
+form,footer,#results{border-top:1px solid #c1a46966}
+form{display:flex;gap:1em;flex-wrap:wrap;align-items:flex-end;margin-top:1.4em;padding:1.6em 0 .8em}
+label{flex:1 1 auto;color:#bfdaef;font-size:.88rem;letter-spacing:.15em}
+select,button{font:inherit;cursor:pointer;letter-spacing:.05em;border:1px solid #d2ae6a88;color:#f5e1bd;background:#09243b;padding:0 1em;height:3em}
+select{display:block;margin-top:.44em;width:100%}
+button{font-size:.88rem;padding:0 1.46em}
+button:hover,button:focus-visible,select:hover{border-color:#fff6d7;color:white;filter:brightness(1.13)}
+#begin,#data{color:#102341;background:linear-gradient(120deg,#d8b878,#ffecbd 58%,#d7b477)}
+.intro{color:#e1ebed}
+#feedback{margin:.6em 0;color:#ffd992}
+#results{padding-block:1em}
+#control{display:flex;gap:.8em;flex-wrap:wrap;justify-content:flex-end}
+.grid{overflow:auto}
+table{width:100%;text-align:right;white-space:nowrap;border-collapse:collapse}
+td,th{padding:.48em .66em;border-bottom:1px solid #657e8d55}
+td:first-child,th:first-child{text-align:left}
+td:nth-child(5){color:var(--gold)}
+th{color:#b1d1e5;font-size:.86em;font-weight:400}
+td{font-variant-numeric:tabular-nums}
+footer,#device{font-size:.8rem;color:#9eb9ca}
+footer{padding-top:1.32em}
+p{margin-top:0}
+footer p{margin-bottom:.6em}
+#stage{display:grid;place-items:center;background:#020915;position:fixed;inset:0}
+canvas{width:min(100vw,177.777778vh);height:min(100vh,56.25vw);display:block}
+#status{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:1em;justify-content:space-between;padding:2em 4vw 1.75em;background:linear-gradient(transparent,#021224ec)}
+#status span{letter-spacing:.12em;text-shadow:0 1px 4px #000}
+body.measuring{overflow:hidden}
+@media(max-width:690px){h1{font-size:1.4rem}form{gap:.8em}button{font-size:.93rem}header span{letter-spacing:.17em}#status{font-size:.84rem}}

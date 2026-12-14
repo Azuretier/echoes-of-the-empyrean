@@ -1,0 +1,10 @@
+{
+ "compilerOptions": {
+ "target":"ES2022", "lib":["ES2022","DOM","DOM.Iterable"],
+ "skipLibCheck":true,"useDefineForClassFields":true,
+ "module":"ESNext", "moduleResolution":"bundler",
+ "allowImportingTsExtensions": true, "resolveJsonModule":true,
+ "isolatedModules":true,"types":["vite/client"],"moduleDetection":"force",
+ "noEmit":true, "strict":true
+ }, "include":["src"]
+}

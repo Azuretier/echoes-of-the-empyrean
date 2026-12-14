@@ -1,0 +1,311 @@
+[
+ {
+  "name": "eye",
+  "sites": 78,
+  "cornerCombinations": 62712,
+  "hasCorrection": true,
+  "selected": [
+   {
+    "size": -1,
+    "open": {
+     "maximum": 6.623662,
+     "minimum": 0.3689657,
+     "gap": 6.6317337
+    },
+    "mid": {
+     "maximum": 3.311831,
+     "minimum": 0.1844828,
+     "gap": 3.3158669
+    },
+    "closed": {
+     "maximum": 3e-7,
+     "minimum": -3e-7,
+     "gap": 0.0000064
+    }
+   },
+   {
+    "size": -0.1,
+    "open": {
+     "maximum": 8.0402958,
+     "minimum": 0.4239574,
+     "gap": 8.0469865
+    },
+    "mid": {
+     "maximum": 4.020148,
+     "minimum": 0.2119787,
+     "gap": 4.0234932
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.0000064
+    }
+   },
+   {
+    "size": 0,
+    "open": {
+     "maximum": 8.1976995,
+     "minimum": 0.4300675,
+     "gap": 8.2042662
+    },
+    "mid": {
+     "maximum": 4.0988498,
+     "minimum": 0.2150338,
+     "gap": 4.1021331
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.0000064
+    }
+   },
+   {
+    "size": 0.35,
+    "open": {
+     "maximum": 8.7486127,
+     "minimum": 0.4514532,
+     "gap": 8.7547804
+    },
+    "mid": {
+     "maximum": 4.3743064,
+     "minimum": 0.2257266,
+     "gap": 4.3773902
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.0000064
+    }
+   },
+   {
+    "size": 1,
+    "open": {
+     "maximum": 9.7717371,
+     "minimum": 0.4911694,
+     "gap": 9.7772832
+    },
+    "mid": {
+     "maximum": 4.8858686,
+     "minimum": 0.2455847,
+     "gap": 4.8886416
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.0000064
+    }
+   }
+  ],
+  "extremes": {
+   "min": -0.0016854,
+   "max": 0.0016854,
+   "worst": 0.005595
+  }
+ },
+ {
+  "name": "skin",
+  "sites": 78,
+  "cornerCombinations": 62712,
+  "hasCorrection": true,
+  "selected": [
+   {
+    "size": -1,
+    "open": {
+     "maximum": 6.623662,
+     "minimum": 0.3689657,
+     "gap": 6.6317337
+    },
+    "mid": {
+     "maximum": 3.311831,
+     "minimum": 0.1844828,
+     "gap": 3.3158669
+    },
+    "closed": {
+     "maximum": 3e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": -0.1,
+    "open": {
+     "maximum": 8.0402958,
+     "minimum": 0.4239574,
+     "gap": 8.0469865
+    },
+    "mid": {
+     "maximum": 4.020148,
+     "minimum": 0.2119787,
+     "gap": 4.0234932
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": 0,
+    "open": {
+     "maximum": 8.1976995,
+     "minimum": 0.4300675,
+     "gap": 8.2042662
+    },
+    "mid": {
+     "maximum": 4.0988498,
+     "minimum": 0.2150338,
+     "gap": 4.1021331
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": 0.35,
+    "open": {
+     "maximum": 8.7486127,
+     "minimum": 0.4514532,
+     "gap": 8.7547804
+    },
+    "mid": {
+     "maximum": 4.3743064,
+     "minimum": 0.2257266,
+     "gap": 4.3773902
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": 1,
+    "open": {
+     "maximum": 9.7717371,
+     "minimum": 0.4911694,
+     "gap": 9.7772832
+    },
+    "mid": {
+     "maximum": 4.8858686,
+     "minimum": 0.2455847,
+     "gap": 4.8886416
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   }
+  ],
+  "extremes": {
+   "min": -0.0016886,
+   "max": 0.0016886,
+   "worst": 0.0056054
+  }
+ },
+ {
+  "name": "skin-low",
+  "sites": 78,
+  "cornerCombinations": 62712,
+  "hasCorrection": true,
+  "selected": [
+   {
+    "size": -1,
+    "open": {
+     "maximum": 6.623662,
+     "minimum": 0.3689657,
+     "gap": 6.6317337
+    },
+    "mid": {
+     "maximum": 3.311831,
+     "minimum": 0.1844828,
+     "gap": 3.3158669
+    },
+    "closed": {
+     "maximum": 3e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": -0.1,
+    "open": {
+     "maximum": 8.0402958,
+     "minimum": 0.4239574,
+     "gap": 8.0469865
+    },
+    "mid": {
+     "maximum": 4.020148,
+     "minimum": 0.2119787,
+     "gap": 4.0234932
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": 0,
+    "open": {
+     "maximum": 8.1976995,
+     "minimum": 0.4300675,
+     "gap": 8.2042662
+    },
+    "mid": {
+     "maximum": 4.0988498,
+     "minimum": 0.2150338,
+     "gap": 4.1021331
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": 0.35,
+    "open": {
+     "maximum": 8.7486127,
+     "minimum": 0.4514532,
+     "gap": 8.7547804
+    },
+    "mid": {
+     "maximum": 4.3743064,
+     "minimum": 0.2257266,
+     "gap": 4.3773902
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   },
+   {
+    "size": 1,
+    "open": {
+     "maximum": 9.7717371,
+     "minimum": 0.4911694,
+     "gap": 9.7772832
+    },
+    "mid": {
+     "maximum": 4.8858686,
+     "minimum": 0.2455847,
+     "gap": 4.8886416
+    },
+    "closed": {
+     "maximum": 4e-7,
+     "minimum": -3e-7,
+     "gap": 0.000007
+    }
+   }
+  ],
+  "extremes": {
+   "min": -0.0016886,
+   "max": 0.0016886,
+   "worst": 0.0056054
+  }
+ }
+]

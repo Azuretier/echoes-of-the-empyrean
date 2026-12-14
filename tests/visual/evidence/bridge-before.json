@@ -1,0 +1,105 @@
+[
+  {
+    "hz": 24,
+    "seen": 1,
+    "total": 34,
+    "firstZ": -10.73077,
+    "lastZ": -10.73077,
+    "visibleSeconds": 0.04167,
+    "maxSeparation": 0.00248,
+    "minHead": 0.19471,
+    "maxFoot": 0.78174,
+    "minGroundHead": 0.3355,
+    "maxTiltDegrees": 0.11828,
+    "peakDegreesPerSecond": 0.65503,
+    "maxPhotoError": 0,
+    "jumped": true,
+    "crossed": true,
+    "poseAndInput": "27493df85c5b5f8c8d0147619887cc19d70a5332427c64c48f52c2305339d0cb",
+    "frames": [
+      {
+        "n": 63,
+        "z": -3.49744,
+        "pitch": -0.1436,
+        "head": 0.3355,
+        "foot": 0.7755,
+        "span": 0.02632,
+        "gap": -0.03057
+      },
+      {
+        "n": 77,
+        "z": -6.76411,
+        "pitch": -0.1436,
+        "head": 0.3355,
+        "foot": 0.7755,
+        "span": 0.04371,
+        "gap": -0.02732
+      },
+      {
+        "n": 88,
+        "z": -9.33077,
+        "pitch": -0.1436,
+        "head": 0.3355,
+        "foot": 0.7755,
+        "span": 0.07326,
+        "gap": -0.015
+      },
+      {
+        "n": 101,
+        "z": -12.36411,
+        "pitch": -0.1436,
+        "head": 0.21202,
+        "foot": 0.66506,
+        "span": 0.24543,
+        "gap": 0.12596
+      },
+      {
+        "n": 113,
+        "z": -16.01025,
+        "pitch": -0.1436,
+        "head": 0.40688,
+        "foot": 0.72374,
+        "span": 0.91226,
+        "gap": 0.75554
+      }
+    ]
+  },
+  {
+    "hz": 60,
+    "seen": 0,
+    "total": 82,
+    "firstZ": null,
+    "lastZ": null,
+    "visibleSeconds": 0,
+    "maxSeparation": -0.00009,
+    "minHead": 0.18625,
+    "maxFoot": 0.78931,
+    "minGroundHead": 0.33547,
+    "maxTiltDegrees": 0.13993,
+    "peakDegreesPerSecond": 0.68224,
+    "maxPhotoError": 0,
+    "jumped": true,
+    "crossed": true,
+    "poseAndInput": "c8840ddbafcf79c77821abe93126c4f9261cb45d5e09fba9138054612bf9d030",
+    "frames": []
+  },
+  {
+    "hz": 120,
+    "seen": 0,
+    "total": 164,
+    "firstZ": null,
+    "lastZ": null,
+    "visibleSeconds": 0,
+    "maxSeparation": -0.00078,
+    "minHead": 0.18069,
+    "maxFoot": 0.79878,
+    "minGroundHead": 0.33546,
+    "maxTiltDegrees": 0.13438,
+    "peakDegreesPerSecond": 0.66615,
+    "maxPhotoError": 0,
+    "jumped": true,
+    "crossed": true,
+    "poseAndInput": "6acd297abe44543122cc9c3a3f44630a257886a7bc3b6734e594177b060f5d04",
+    "frames": []
+  }
+]

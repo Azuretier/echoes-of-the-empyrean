@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#051627">
+<title>天穹の残響　｜　描画速度の計測</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffe3a1' d='M16 0L19 13L31 16L19 19L16 32L13 19L1 16L13 13Z'/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+ <header>
+  <span>Echoes of the Empyrean</span>
+  <h1>天穹の残響 <i>✦</i> 描画速度の計測</h1>
+ </header>
+ <div id="select">
+  <div class="intro">この端末で、本編と同じ3Dシーンを描きます。画面の大きさにかかわらず、指定した解像度で計測します。<br>ほかのタブやアプリの負荷を減らし、終了までこのタブを表示したままにしてください。</div>
+  <form>
+   <label>場面<select id="scene">
+     <option value="field">曙の露台</option>
+     <option value="portrait">星装の間・顔</option>
+     <option value="air">風の輪・飛行</option>
+     <option value="boss">鐘守との戦闘</option>
+    </select></label>
+   <label>解像度<select id="width">
+     <option value="1920">1920 × 1080</option>
+     <option value="1600">1600 × 900</option>
+     <option value="1280">1280 × 720</option>
+     <option value="960">960 × 540</option>
+     <option value="640">640 × 360</option>
+    </select></label>
+   <label>画質<select id="grade">
+     <option value="high">高</option>
+     <option value="medium">中</option>
+     <option value="low">低</option>
+     <option value="all">高・中・低を比較</option>
+    </select></label>
+   <label>フレーム数<select id="count">
+    <option value="180">標準　180枚</option>
+    <option value="360">詳細　360枚</option>
+    <option value="12">簡易　12枚</option>
+   </select></label>
+   <button id="begin">計測を始める</button>
+  </form>
+ </div>
+ <section id="stage" hidden>
+   <canvas aria-label="描画計測中のゲームの映像"></canvas>
+   <div id="status"><span role="status"></span><button id="stop">中止　Esc</button></div>
+ </section>
+ <p id="feedback" role="status"></p>
+ <section id="results" hidden>
+  <div class="grid">
+    <table>
+      <thead><tr><th>場面</th><th>内部解像度</th><th>画質</th><th>枚数</th><th>平均 fps</th><th>中央値 ms</th><th>95％点 ms</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p id="device"></p>
+  <div id="control"><button id="data">詳細を JSON で保存</button><button id="clear">一覧を消す</button></div>
+ </section>
+ <footer>
+  <p>垂直同期とブラウザの制限を受けます。動的解像度、音声、ゲームの操作表示を除外し、進行と3D描画にかかる実時間を計測します。起動と準備の時間は集計から外します。</p>
+  <p>各画質で原則30秒まで計測します。最初の数枚に時間がかかる場合は延長します。簡易計測や短い記録は参考値です。95％点はフレーム間隔の95％が収まる時間です。</p>
+  <p>計測結果は閉じると消えます。外部送信や本編のセーブデータへの書き込みは行いません。</p>
+ </footer>
+</main>
+<script type="module" src="./src/measure.ts"></script>
+</body></html>
