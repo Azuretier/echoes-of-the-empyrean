@@ -79,9 +79,7 @@ class Adventure {
   private lastX=0
   private lastY=0
   private expectedUnlock=false
-  private lockFailed=false
   private pointerBusy=false
-  private timeSincePlay=0
   private readonly held=new Set<string>()
   private readonly pressed=new Set<string>()
   private readonly controls:Controls={held:this.held,pressed:this.pressed,yaw:Math.PI,pitch:-.16}
@@ -94,6 +92,7 @@ class Adventure {
 
   get dialog(){return this.overlay[this.overlay.length-1]}
   get playing(){return this.mode==='game'&&!this.dialog}
+  private get mouseLook(){return this.playing&&this.prefs.autoLock&&!manual}
   get inJourney(){return this.mode==='game'||this.mode==='ending'||this.from==='game'&&this.mode!=='title'}
   get scene():AudioScene{
     if(this.dialog==='dead')return 'death'
@@ -154,7 +153,6 @@ class Adventure {
     const g=this.game,d=this.camera,ev=this.events
     ev.length=0
     if(this.playing){
-      this.timeSincePlay+=dt
       const dx=+this.held.has('ArrowRight')-+this.held.has('ArrowLeft')
       const dy=+this.held.has('ArrowDown')-+this.held.has('ArrowUp')
       if(dx||dy)d.drag(dx*dt*669,dy*dt*565,'field',this.prefs.sensitivity)
@@ -182,7 +180,7 @@ class Adventure {
     }
     this.graphics.render(this.mode,g,this.prefs,dt,this.clock,ev,this.hidden,force,!!this.dialog&&!this.dirty)
     if(this.playing&&this.hud){
-      const hint=this.prefs.autoLock&&!this.lockFailed&&document.pointerLockElement!==canvas&&this.timeSincePlay<10
+      const hint=this.mouseLook&&!!canvas.requestPointerLock&&document.pointerLockElement!==canvas
       if(this.pin>=0){
         const point=ISLANDS[this.pin]
         if(Math.hypot(g.player.pos.x-point.x,g.player.pos.z-point.z)<4.5)this.pin=-1
@@ -231,7 +229,11 @@ class Adventure {
     ui.hidden=this.hidden
     if(skipAnimation)for(const n of ui.querySelectorAll<HTMLElement>('.shade,.scene,.titles,.wordmark'))n.style.animation='none'
     for(const slider of ui.querySelectorAll<HTMLInputElement>('input[type=range]'))this.sliderStyle(slider)
-    canvas.style.cursor=this.playing?'crosshair':this.mode==='viewer'||this.mode==='inventory'||this.mode==='photo'?'grab':'default'
+    this.updateCursor()
+  }
+  private updateCursor(){
+    const draggable=this.playing||this.mode==='viewer'||this.mode==='inventory'||this.mode==='photo'
+    canvas.style.cursor=this.mouseLook?'none':this.dragId>=0?'grabbing':draggable&&!this.dialog?'grab':'default'
   }
   private transition(mode:Mode){
     this.overlay=[]
@@ -271,8 +273,8 @@ class Adventure {
     }
   }
   private requestLock(){
-    if(manual||!this.playing||this.pointerBusy||!this.prefs.autoLock||this.lockFailed||document.pointerLockElement===canvas)return
-    if(!canvas.requestPointerLock){this.lockFailed=true;return}
+    if(!this.mouseLook||this.pointerBusy||!canvas.requestPointerLock||document.pointerLockElement===canvas)return
+    // Esc may temporarily block a new lock. Retry only on a fresh user action.
     try{
       this.pointerBusy=true
       Promise.resolve(canvas.requestPointerLock()).catch(()=>{this.pointerBusy=false})
@@ -330,7 +332,6 @@ class Adventure {
     this.pin=-1
     this.camera.reset(g.player.pos,g.player.yaw,source==='new')
     this.graphics.resetEffect()
-    this.timeSincePlay=0
     this.lastQuickSave=g.elapsed
     this.transition('game')
     this.requestLock()
@@ -505,7 +506,6 @@ class Adventure {
           this.graphics.configure(p)
         }else p[a as 'shake'|'dynamic'|'autoLock'|'muted']=!!Number(b)
         if(a==='dynamic')this.graphics.configure(p)
-        if(a==='autoLock')this.lockFailed=false
         this.applyPrefs();storePrefs(p);break
       default:return
     }
@@ -587,6 +587,7 @@ class Adventure {
     }
     if(this.playing&&controllable.includes(k)){
       e.preventDefault()
+      this.requestLock()
       this.pressed.add(k);this.held.add(k)
     }
   }
@@ -615,7 +616,7 @@ class Adventure {
         this.held.delete(key)
         if(e.pointerId===this.dragId&&(!e.buttons||this.playing&&e.button===1)){
           this.dragId=-1
-          canvas.style.cursor=this.playing?'crosshair':'grab'
+          this.updateCursor()
         }
         return
       }
@@ -629,7 +630,7 @@ class Adventure {
         this.dragId=e.pointerId
         this.lastX=e.clientX;this.lastY=e.clientY
         if(document.pointerLockElement!==canvas)canvas.setPointerCapture(e.pointerId)
-        canvas.style.cursor='grabbing'
+        this.updateCursor()
       }
     }
     canvas.addEventListener('pointerdown',e=>button(e,true),options)
@@ -642,11 +643,13 @@ class Adventure {
       const mask=e.button===0?1:e.button===2?2:4
       button(e,!!(e.buttons&mask))
     },options)
-    window.addEventListener('pointercancel',()=>this.clear(),options)
+    window.addEventListener('pointercancel',()=>{this.clear();this.updateCursor()},options)
     window.addEventListener('mousemove',e=>{
-      if(this.playing&&document.pointerLockElement===canvas){
-        if(Math.abs(e.movementX)<340&&Math.abs(e.movementY)<340)this.camera.drag(e.movementX,e.movementY,'field',this.prefs.sensitivity)
-      }
+      if(!this.playing)return
+      // Keep the camera responsive until the browser grants pointer lock.
+      // An unlocked middle-button drag is handled by pointermove below.
+      if(document.pointerLockElement!==canvas&&(!this.mouseLook||e.target!==canvas||this.dragId>=0))return
+      if(Math.abs(e.movementX)<340&&Math.abs(e.movementY)<340)this.camera.drag(e.movementX,e.movementY,'field',this.prefs.sensitivity)
     },options)
     canvas.addEventListener('pointermove',e=>{
       if(this.dialog||e.pointerId!==this.dragId||document.pointerLockElement===canvas)return
@@ -664,7 +667,8 @@ class Adventure {
     document.addEventListener('pointerlockchange',()=>{
       this.pointerBusy=false
       if(document.pointerLockElement===canvas){
-        if(!this.playing)this.unlock()
+        this.expectedUnlock=false
+        if(!this.playing||!this.prefs.autoLock)this.unlock()
         return
       }
       if(this.expectedUnlock){this.expectedUnlock=false;return}
@@ -673,8 +677,6 @@ class Adventure {
     },options)
     document.addEventListener('pointerlockerror',()=>{
       this.pointerBusy=false
-      this.lockFailed=true
-      if(this.playing)info('中ボタンのドラッグ、または矢印キーで視点移動')
     },options)
     window.addEventListener('blur',()=>{this.clear();if(!manual)this.pause()},options)
     document.addEventListener('visibilitychange',()=>{

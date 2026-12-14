@@ -58,6 +58,15 @@ npx tsx tests/quest/departure.ts
 
 進行状況と外見はブラウザ内に保存します。公開サイトと開発サーバーでは保存先が異なります。記録を移すには「環境設定 → セーブの移行」を使ってください。
 
+### マウス視点のブラウザテスト
+
+Chrome が入った PC で、ビルド後に `npm run preview` を起動します。別のターミナルで以下を実行すると、[視点操作のテスト](tests/browser/pointer-lock.cjs) が一時的なプロフィールでゲームを開きます。Esc 直後にブラウザが固定を拒否した状況を再現し、方位計の変化からカメラの動きを確認します。各メニューや別タブからの復帰、固定オフ時の中ボタンドラッグも検査します。
+
+```sh
+npm install --no-save --package-lock=false playwright-core
+node tests/browser/pointer-lock.cjs
+```
+
 [進行テスト](tests/quest/README.md) · [姿勢と接地の検証](tests/visual/README.md) · [GLB の書き出し](tests/model/README.md) · [美術設計](ART_DIRECTION.md)
 
 ## 公開範囲と利用条件
